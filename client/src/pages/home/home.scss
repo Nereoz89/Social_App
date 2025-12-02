@@ -1,0 +1,17 @@
+@use "../../style.scss";
+
+.home {
+  @include style.themify(style.$themes) {
+    background-color: style.themed("bgSoft");
+    padding: 20px 70px;
+    min-height: 100vh;
+
+    @include style.mobile {
+      padding: 10px;
+    }
+
+    @include style.tablet {
+      padding: 20px;
+    }
+  }
+}
